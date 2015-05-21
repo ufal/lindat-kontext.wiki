@@ -1,0 +1,28 @@
+
+h3. Corpus
+
+Corpus is a (by Wikipedia definition) "large and structured set of texts ... They are used to do statistical analysis and hypothesis testing, checking occurrences or validating linguistic rules within a specific language territory". The fact that the set is large is arguable and there are many more applications like machine translation but these are the basic use cases.
+
+Typical corpus will look like a list of words with lemmas and part-of-speech tags.
+
+h3. Treebank
+
+Treebank is basically a corpus that contains additional information about syntactic tree structure of the sentence.
+
+h3. Corpus manager
+
+Corpus manager is a tool that solves the tasks of storing corpus in a format suitable for efficient querying and provides some API for querying.
+
+h3. Manatee
+
+Manatee is a corpus management tool including corpus building and indexing, fast querying and providing basic statistical measures (see http://nlp.fi.muni.cz/trac/noske). It utilitates a fast indexing library called Finlib.
+
+h3. Bonito
+
+Bonito is a graphical user interface to corpora mantained by Manatee (see http://nlp.fi.muni.cz/trac/noske). It is available as a standalone graphical application in Tcl/Tk (version Bonito1, not developed/supported anymore) and web interface in Python (version Bonito2, under constant development).
+
+h3. KonText
+
+KonText is a fork of the Bonito 2.68 python web interface to the corpus management tool Manatee.
+It is maintained by the Institute of the Czech National Corpus (ÚČNK). Version 0.5.4 contains all the key features of the Bonito 2.98.3 (primarily a support for parallel corpora).
+See https://bitbucket.org/ucnk/kontext for the source code and http://www.korpus.cz for the installation at ÚČNK.
