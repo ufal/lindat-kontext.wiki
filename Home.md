@@ -19,7 +19,7 @@ Start with [an overview](/ufal/lindat-kontext/src/lindat-release-0.5.x/INSTALL.r
 
 ## LINDAT KonText architecture
 
-LINDAT KonText is available at http://lindat.mff.cuni.cz/services/kontext. More information can be found [here](LINDATArchitecture).
+LINDAT KonText is available at http://lindat.mff.cuni.cz/services/kontext. More information can be found [here](LINDAT Architecture).
 
 ## Development notes
 
