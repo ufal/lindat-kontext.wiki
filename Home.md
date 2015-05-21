@@ -24,7 +24,7 @@ LINDAT KonText is available at http://lindat.mff.cuni.cz/services/kontext. More 
 ## Development notes
 
 * [Development](Development)
-* [Interesting links](InterestingLinks)
+* [Interesting links](Interesting Links)
 * [converted corpora](https://github.com/ufal/lindat-kontext-ovm) of [OVM – Otázky Václava Moravce](http://hdl.handle.net/11858/00-097C-0000-000D-EC98-3)
 
 ## Corpora conversions
