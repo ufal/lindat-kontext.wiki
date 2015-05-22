@@ -1,6 +1,6 @@
 # LINDAT KonText
 
-This is a fork of the [KonText](https://bitbucket.org/ucnk/kontext) project based on [Bonito and Manatee](http://nlp.fi.muni.cz/trac/noske) for the [LINDAT/CLARIN project](http://lindat.cz) maintained by [UFAL MFF UK](http://ufal.mff.cuni.cz/).
+This is a fork of the [KonText](https://github.com/czcorpus/kontext) project based on [Bonito and Manatee](http://nlp.fi.muni.cz/trac/noske) for the [LINDAT/CLARIN project](http://lindat.cz) maintained by [UFAL MFF UK](http://ufal.mff.cuni.cz/).
 
 You should start with [basic terminology](Glossary).
 
