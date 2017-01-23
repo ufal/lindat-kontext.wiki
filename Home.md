@@ -8,7 +8,7 @@ You should start with [basic terminology](Glossary).
 
 * support for Shibboleth authentication (using [LINDAT AAI](https://redmine.ms.mff.cuni.cz/projects/lindat-aai))
 * CLARIN [Federated Content Search](FCS) support (REST like API)
-* [LINDAT/CLARIN branding](https://redmine.ms.mff.cuni.cz/projects/lindat-common)
+* [LINDAT/CLARIN branding](https://github.com/ufal/lindat-kontext/wiki/LINDAT-CLARIN-branding)
 * front page with list of available corpora
 * small javascript enhancements in GUI
 
