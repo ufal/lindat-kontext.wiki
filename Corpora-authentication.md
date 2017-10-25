@@ -2,9 +2,9 @@
 
 The value in entitlement header is split on `;` the resulting values are mached against the mapping defined in auth plugins config section:
 ```
-            <entitlements_to_groups extension-by="lindat">
-                <entitlement_to_group>urn:cuni:affiliation:staff@org1297.mff.cuni.cz=ufal</entitlement_to_group>
-            </entitlements_to_groups>
+<entitlements_to_groups extension-by="lindat">
+    <entitlement_to_group>urn:cuni:affiliation:staff@org1297.mff.cuni.cz=ufal</entitlement_to_group>          
+</entitlements_to_groups>
 ```
 meaning `urn:cuni:affiliation:staff@org1297.mff.cuni.cz` will be mapped to group `ufal`.
 
