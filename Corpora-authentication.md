@@ -19,6 +19,8 @@ There are two implicit groups - `anonymous` and `authenticated`. Every user is i
 In the `corplist.xml` you define a new attribute `access` on corpora elements. This is a comma (`,`) separated list of group names whose members have access to the corpus.
 If you don't specify the `access` attribute, then the access is set to `anonymous` - accessible by everyone.
 
+Don't put restrictions on your default corpus.
+
 Technically this is achieved by implementing permitted_corpora in auth_plugin and exposing the list in `ajax_get_permitted_corpora` for view.jsx.
 
 The correct function depends on correct setting of **login_url** in auth_plugin config, this should be:
